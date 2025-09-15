@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="StarRatingFeedbackView">
+    <Title>Star Rating Feedback</Title>
+    <FormContainer id="formContainer">
+      <FormElement id="formElementRating">
+        <Label id="labelRating" text="Rating:" tooltip="Please rate your experience"/>
+        <DropDownByIndex id="dropDownRating"  width="150px">
+          <items>
+            <item text="1 Star" key="1"/>
+            <item text="2 Stars" key="2"/>
+            <item text="3 Stars" key="3"/>
+            <item text="4 Stars" key="4"/>
+            <item text="5 Stars" key="5"/>
+          </items>
+        </DropDownByIndex>
+      </FormElement>
+      <FormElement id="formElementComments">
+        <Label id="labelComments" text="Comments:" tooltip="Add your feedback here"/>
+        <InputField id="inputFieldComments"  width="300px" multiline="true" height="100px"/>
+      </FormElement>
+      <FormElement id="formElementSubmit">
+          <Button id="buttonSubmit" text="Submit Feedback" tooltip="Submit your feedback"/>
+      </FormElement>
+      <MessageArea id="messageArea" />
+    </FormContainer>
+  </View>
+  <Controller name="StarRatingFeedbackViewController">
+    <!-- Methods for UI interaction -->
+    <method name="onSubmit">
+      <!--Implementation to handle feedback submission-->
+      <source>buttonSubmit</source>
+      <sourceType>Button</sourceType>
+    </method>
+    <method name="onRatingChange">
+      <!--Implementation to handle rating selection changes -->
+      <source>dropDownRating</source>
+      <sourceType>DropDownByIndex</sourceType>
+    </method>
+      <method name="handleMessage">
+        <!--Method to display messages in the MessageArea-->
+        <parameter name="message" type="string"/>
+      </method>
+
+  </Controller>
+</WebDynpro>

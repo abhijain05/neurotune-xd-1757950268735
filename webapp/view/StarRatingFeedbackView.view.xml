@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:core="sap.ui.core"
+  xmlns:richtexteditor="sap.ui.richtexteditor"
+  xmlns:viz="sap.viz.ui5"
+  controllerName="preview.app.controller.StarRatingFeedbackView"
+  displayBlock="true">
+  <Page title="StarRatingFeedbackView" enableScrolling="true">
+    <content>
+      <Page id="page_bg38deq4" title="StarRatingFeedback">
+        <form:SimpleForm id="simpleform_7td5sqp8" editable="true" layout="ResponsiveGridLayout">
+          <Label id="label_9n6hb5gs" text="Rating:"/>
+          <Input id="input_xm996t1n" placeholder="Rating:" value="{/rating:}"/>
+          <Label id="label_8ygpgy1t" text="Comments:"/>
+          <Button id="button_9zr2dlun" text="Submit Feedback" type="Emphasized"/>
+        </form:SimpleForm>
+      </Page>
+    </content>
+  </Page>
+</mvc:View>
