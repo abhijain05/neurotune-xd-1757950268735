@@ -1,0 +1,174 @@
+{
+  "orders": [
+    {
+      "orderID": "ORD-2023-1001",
+      "customerID": "CUST-10035",
+      "date": "2023-11-01",
+      "status": "Open",
+      "totalAmount": 1299.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-001",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "123 Main St, Anytown, USA",
+        "deliveryDate": "2023-11-05"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1002",
+      "customerID": "CUST-10036",
+      "date": "2023-11-02",
+      "status": "In Progress",
+      "totalAmount": 249.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-002",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "456 Oak Ave, Anytown, USA",
+        "deliveryDate": "2023-11-06"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1003",
+      "customerID": "CUST-10037",
+      "date": "2023-11-03",
+      "status": "Completed",
+      "totalAmount": 39.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-004",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "789 Pine Ln, Anytown, USA",
+        "deliveryDate": "2023-11-07"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1004",
+      "customerID": "CUST-10038",
+      "date": "2023-11-04",
+      "status": "Open",
+      "totalAmount": 79.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-005",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "101 Elm Rd, Anytown, USA",
+        "deliveryDate": "2023-11-08"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1005",
+      "customerID": "CUST-10039",
+      "date": "2023-11-05",
+      "status": "In Progress",
+      "totalAmount": 29.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-003",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "222 Maple Dr, Anytown, USA",
+        "deliveryDate": "2023-11-09"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1006",
+      "customerID": "CUST-10040",
+      "date": "2023-11-06",
+      "status": "Completed",
+      "totalAmount": 149.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-009",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "333 Birch Ct, Anytown, USA",
+        "deliveryDate": "2023-11-10"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1007",
+      "customerID": "CUST-10041",
+      "date": "2023-11-07",
+      "status": "Open",
+      "totalAmount": 299.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-006",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "444 Oak St, Anytown, USA",
+        "deliveryDate": "2023-11-11"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1008",
+      "customerID": "CUST-10042",
+      "date": "2023-11-08",
+      "status": "In Progress",
+      "totalAmount": 59.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-007",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "555 Pine Ave, Anytown, USA",
+        "deliveryDate": "2023-11-12"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1009",
+      "customerID": "CUST-10043",
+      "date": "2023-11-09",
+      "status": "Completed",
+      "totalAmount": 49.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-008",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "666 Elm Ln, Anytown, USA",
+        "deliveryDate": "2023-11-13"
+      }
+    },
+    {
+      "orderID": "ORD-2023-1010",
+      "customerID": "CUST-10044",
+      "date": "2023-11-10",
+      "status": "Open",
+      "totalAmount": 99.99,
+      "lineItems": [
+        {
+          "productID": "PROD-2023-010",
+          "quantity": 1
+        }
+      ],
+      "deliveryInfo": {
+        "address": "777 Maple Rd, Anytown, USA",
+        "deliveryDate": "2023-11-14"
+      }
+    }
+  ]
+}

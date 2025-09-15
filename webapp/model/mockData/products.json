@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "productID": "PROD-2023-001",
+      "name": "Laptop",
+      "description": "High-performance laptop for professional use",
+      "category": "Electronics",
+      "price": 1299.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/laptop.jpg"
+    },
+    {
+      "productID": "PROD-2023-002",
+      "name": "Office Chair",
+      "description": "Ergonomic office chair for comfortable seating",
+      "category": "Furniture",
+      "price": 249.99,
+      "inventoryStatus": "Out of Stock",
+      "imageURL": "https://example.com/chair.jpg"
+    },
+    {
+      "productID": "PROD-2023-003",
+      "name": "Wireless Mouse",
+      "description": "Comfortable wireless mouse with long battery life",
+      "category": "Electronics",
+      "price": 29.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/mouse.jpg"
+    },
+    {
+      "productID": "PROD-2023-004",
+      "name": "Desk Lamp",
+      "description": "Adjustable desk lamp with LED lighting",
+      "category": "Furniture",
+      "price": 39.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/lamp.jpg"
+    },
+    {
+      "productID": "PROD-2023-005",
+      "name": "External Hard Drive",
+      "description": "1TB external hard drive for data storage",
+      "category": "Electronics",
+      "price": 79.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/hdd.jpg"
+    },
+    {
+      "productID": "PROD-2023-006",
+      "name": "Monitor",
+      "description": "27-inch monitor with high resolution display",
+      "category": "Electronics",
+      "price": 299.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/monitor.jpg"
+    },
+    {
+      "productID": "PROD-2023-007",
+      "name": "Keyboard",
+      "description": "Ergonomic keyboard with comfortable keys",
+      "category": "Electronics",
+      "price": 59.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/keyboard.jpg"
+    },
+    {
+      "productID": "PROD-2023-008",
+      "name": "Webcam",
+      "description": "HD webcam for video conferencing",
+      "category": "Electronics",
+      "price": 49.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/webcam.jpg"
+    },
+    {
+      "productID": "PROD-2023-009",
+      "name": "Printer",
+      "description": "All-in-one printer for home and office use",
+      "category": "Electronics",
+      "price": 149.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/printer.jpg"
+    },
+    {
+      "productID": "PROD-2023-010",
+      "name": "Speakers",
+      "description": "High-quality speakers for immersive audio experience",
+      "category": "Electronics",
+      "price": 99.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://example.com/speakers.jpg"
+    }
+  ]
+}

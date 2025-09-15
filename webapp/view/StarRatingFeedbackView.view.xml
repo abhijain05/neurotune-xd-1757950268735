@@ -1,23 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<mvc:View xmlns:mvc="sap.ui.core.mvc"
+<mvc:View
+  controllerName="converted.starratingfeedbackview.controller.StarRatingFeedbackView"
+  xmlns:mvc="sap.ui.core.mvc"
   xmlns="sap.m"
   xmlns:layout="sap.ui.layout"
   xmlns:form="sap.ui.layout.form"
   xmlns:core="sap.ui.core"
-  xmlns:richtexteditor="sap.ui.richtexteditor"
-  xmlns:viz="sap.viz.ui5"
-  controllerName="preview.app.controller.StarRatingFeedbackView"
-  displayBlock="true">
-  <Page title="StarRatingFeedbackView" enableScrolling="true">
+  displayBlock="true"
+          xmlns:commons="sap.ui.commons">
+  <Page title="Star Rating Feedback" showNavButton="false">
     <content>
-      <Page id="page_bg38deq4" title="StarRatingFeedback">
-        <form:SimpleForm id="simpleform_7td5sqp8" editable="true" layout="ResponsiveGridLayout">
-          <Label id="label_9n6hb5gs" text="Rating:"/>
-          <Input id="input_xm996t1n" placeholder="Rating:" value="{/rating:}"/>
-          <Label id="label_8ygpgy1t" text="Comments:"/>
-          <Button id="button_9zr2dlun" text="Submit Feedback" type="Emphasized"/>
-        </form:SimpleForm>
-      </Page>
+      <form:SimpleForm
+        id="feedbackForm"
+        editable="true"
+        layout="ResponsiveGridLayout"
+        title="Provide Your Feedback">
+        <form:content>
+          <Label id="ratingLabel" text="Rating:" tooltip="Please rate your experience"/>
+          <Select
+            id="ratingSelect"
+            selectedKey="{view>/rating}"
+            change="onRatingChange"
+            width="150px"
+            ariaLabelledBy="ratingLabel" >
+            <core:Item key="1" text="1 Star"/>
+            <core:Item key="2" text="2 Stars"/>
+            <core:Item key="3" text="3 Stars"/>
+            <core:Item key="4" text="4 Stars"/>
+            <core:Item key="5" text="5 Stars"/>
+          </Select>
+          <Label id="commentsLabel" text="Comments:" tooltip="Add your feedback here"/>
+          <TextArea
+            id="commentsTextArea"
+            value="{view>/comments}"
+            width="300px"
+            rows="5"
+            placeholder="Enter your comments"
+            ariaLabelledBy="commentsLabel"/>
+          <Button
+            id="submitButton"
+            text="Submit Feedback"
+            type="Emphasized"
+            press="onSubmitFeedback"
+            tooltip="Submit your feedback"/>
+          <MessageStrip
+            id="messageArea"
+            text="This is a message area."
+            type="Information"
+            showIcon="true"
+            showCloseButton="true"/>
+          <Button
+            id="messagePopoverBtn"
+            icon="sap-icon://message-popup"
+            press="handleMessagePopoverPress"
+            tooltip="Show Messages"/>
+        </form:content>
+      </form:SimpleForm>
     </content>
   </Page>
 </mvc:View>

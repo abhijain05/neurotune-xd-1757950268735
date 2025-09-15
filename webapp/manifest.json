@@ -63,39 +63,26 @@
       },
       "routes": [
         {
-          "name": "main",
           "pattern": "",
-          "target": [
-            "main"
-          ]
+          "name": "main",
+          "target": "main"
         },
         {
-          "name": "first",
-          "pattern": "first",
-          "target": [
-            "main"
-          ]
-        },
-        {
-          "name": "second",
           "pattern": "second",
-          "target": [
-            "second"
-          ]
+          "name": "second",
+          "target": "second"
         }
       ],
       "targets": {
         "main": {
           "viewName": "StarRatingFeedbackView",
-          "viewLevel": 1,
-          "controlId": "app",
-          "controlAggregation": "pages"
+          "viewId": "StarRatingFeedbackView",
+          "viewLevel": 1
         },
         "second": {
           "viewName": "SecondView",
-          "viewLevel": 1,
-          "controlId": "app",
-          "controlAggregation": "pages"
+          "viewId": "SecondView",
+          "viewLevel": 2
         }
       }
     }
